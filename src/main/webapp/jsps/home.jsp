@@ -47,7 +47,7 @@
 <body>
 
 <header>
-    <h1>🚀 WELCOME TO kk DEVOPS ONLINE TRAINING KK BATCH ON JUNE 28 2026 7:30 PM online batch IST🚀</h1>
+    <h1>🚀 WELCOME TO new online kk DEVOPS ONLINE TRAINING KK BATCH ON JUNE 28 2026 7:30 PM online batch IST🚀</h1>
     <h3>Training | Development | Consulting</h3>
 </header>
 
